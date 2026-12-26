@@ -62,7 +62,7 @@ For each formula the script writes the file, compares its size and SHA-256 with 
 From a clean copy of this folder, on one laptop, with CaDiCaL 3.1.1 and at most three workers:
 
 - All 98 formulas and the three controls have the sizes and hashes of the ledger.
-- **All 98 formulas** were solved and replayed on 26 December 2026. All of them are unsatisfiable, and `es7.py` accepted every certificate. The run took about two and a half hours.
+- **All 98 formulas** were solved and replayed on 26 December 2026. All of them are unsatisfiable, and `es7.py` accepted every certificate. The run took 170 minutes, in batches of formula numbers, three at a time.
 - The three controls are satisfiable, and each model satisfies every clause. The damaged certificates were rejected.
 
 Before this folder was made, all 98 formulas were solved and replayed twice, once on our side and once by a second author, with the same hashes. Those runs used the same programs under older names.
