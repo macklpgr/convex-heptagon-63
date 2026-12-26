@@ -6,7 +6,7 @@
 
 The conjectured answer is 33. This improves the bound of [65](https://github.com/macklpgr/convex-heptagon-65).
 
-The written proof is in the paper *Every 63 points contain a convex heptagon*: [PDF](paper/main.pdf), [source](paper/main.tex). It needs 98 new formulas to be unsatisfiable. This folder has the programs that write them, and a script that checks them.
+The written proof is in the paper *Every 63 points contain a convex heptagon*: [hexagon:2612.08083](https://hexagonmath.org/2612.08083), [PDF](paper/main.pdf), [source](paper/main.tex). It needs 98 new formulas to be unsatisfiable. This folder has the programs that write them, and a script that checks them.
 
 ## What to trust
 
@@ -62,7 +62,7 @@ For each formula the script writes the file, compares its size and SHA-256 with 
 From a clean copy of this folder, on one laptop, with CaDiCaL 3.1.1 and at most three workers:
 
 - All 98 formulas and the three controls have the sizes and hashes of the ledger.
-- **49 of the 98 formulas have been solved and replayed so far**, on 26 December 2026 at 01:28 UTC: formulas 1 to 43 and 45 to 50. All of them are unsatisfiable, and `es7.py` accepted every certificate. The run goes on, and this section will be updated when it ends.
+- **All 98 formulas** were solved and replayed on 26 December 2026. All of them are unsatisfiable, and `es7.py` accepted every certificate. The run took about two and a half hours.
 - The three controls are satisfiable, and each model satisfies every clause. The damaged certificates were rejected.
 
 Before this folder was made, all 98 formulas were solved and replayed twice, once on our side and once by a second author, with the same hashes. Those runs used the same programs under older names.
